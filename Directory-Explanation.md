@@ -22,5 +22,6 @@
         /filetree.json
         /img.json
         /video.json
+        /plugin.json
     /...
 ```
