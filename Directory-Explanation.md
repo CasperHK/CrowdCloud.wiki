@@ -12,3 +12,14 @@
     /main.go
 /Makefile
 ```
+
+```text
+/user-data
+    /1
+    /2
+    /3
+        /videos
+        /images
+        /documents
+    /...
+```
