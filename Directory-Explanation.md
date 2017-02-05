@@ -18,8 +18,9 @@
     /1
     /2
     /3
-        /videos
-        /images
-        /documents
+        /data              [Root directory of a user]
+        /filetree.json
+        /img.json
+        /video.json
     /...
 ```
