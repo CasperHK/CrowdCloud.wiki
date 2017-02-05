@@ -1,0 +1,14 @@
+```text
+/client
+    /templates
+    /css
+    /js
+    /downloads
+    /user-data
+/server
+    /auth
+    /valid
+    /db
+    /main.go
+/Makefile
+```
